@@ -1,3 +1,10 @@
 # node-hello
 
-Small Node.js starter project for this Ubuntu WSL environment.
+Node.js starter project for Ubuntu WSL.
+
+## Commands
+
+```bash
+npm test
+npm start
+```
